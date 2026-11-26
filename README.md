@@ -2,6 +2,10 @@
 
 **当前版本：1.0.0**
 
+[下载 Android APK（1.0.0 调试版）](https://github.com/CFn-ovo/AutoClicker/releases/download/v1.0.0/AutoClicker-1.0.0-debug.apk) · [查看所有版本](https://github.com/CFn-ovo/AutoClicker/releases)
+
+需要 Android 8.0 或更高版本。该安装包使用调试签名，后续正式签名版本可能需要先卸载此版本才能安装。
+
 Android 免 Root 连点器，使用无障碍服务执行用户配置的手势。应用不申请网络权限。
 
 ## 使用
