@@ -1,5 +1,5 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
-    <application android:name=".ClickerApp" android:allowBackup="false" android:label="连点器" android:theme="@android:style/Theme.Material.Light.NoActionBar" android:supportsRtl="true">
+    <application android:icon="@mipmap/ic_launcher" android:roundIcon="@mipmap/ic_launcher" android:name=".ClickerApp" android:allowBackup="false" android:label="连点器" android:theme="@android:style/Theme.Material.Light.NoActionBar" android:supportsRtl="true">
         <activity android:name=".MainActivity" android:exported="true"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity>
         <service android:name=".ClickService" android:exported="true" android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE" android:label="连点器点击服务">
             <intent-filter><action android:name="android.accessibilityservice.AccessibilityService"/></intent-filter>
